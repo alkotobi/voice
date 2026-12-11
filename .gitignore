@@ -1,0 +1,28 @@
+# Build output
+/bin/
+go/bin/
+
+# Runtime audio / local output
+*.aiff
+*.aif
+*.aifc
+*.wav
+*.m4a
+*.mp3
+*.flac
+*.ogg
+*.caf
+/out/
+
+# Secrets & local config
+.env
+.env.*
+!.env.example
+
+# Logs
+*.log
+
+# Editors / OS
+.DS_Store
+.idea/
+.vscode/
